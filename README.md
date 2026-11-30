@@ -108,7 +108,7 @@ Os resultados representam os produtos disponíveis nas páginas analisadas duran
 ### 2. Clonar o repositório
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone github.com/Gabriel-Augusto-Anjo/Webscraping-Ecommerce
 ```
 
 Entre na pasta do projeto:
@@ -165,4 +165,4 @@ O desenvolvimento deste projeto permitiu praticar conceitos fundamentais de enge
 ## Possíveis melhorias futuras
 
 - Registrar data e horário de cada coleta.
-- Monitorar variações de
+- Monitorar variações de preços.
